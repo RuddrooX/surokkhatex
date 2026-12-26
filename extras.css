@@ -47,3 +47,7 @@
 }
 /* research cards keep their look; team grid on small screens */
 @media (max-width:900px){.tm-grid{grid-template-columns:1fr 1fr}}
+
+.foot-social{margin:.4rem 0 .2rem}
+.fb-link{display:inline-flex;align-items:center;gap:.5rem;background:#1877F2;color:#fff;text-decoration:none;font-weight:700;font-size:.9rem;padding:.55em 1.1em;border-radius:999px;transition:transform .15s,box-shadow .15s}
+.fb-link:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(24,119,242,.35)}

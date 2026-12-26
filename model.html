@@ -39,7 +39,7 @@
     </div>
     <div class="ops-pane" id="paneSC">
       <div class="sc-wrap">
-        <div class="sc-mapbox"><svg id="scMap" viewBox="0 0 600 640" aria-label="Supply chain map of Bangladesh"></svg><p class="tiny">Schematic map, not to scale. Tap a step or a pin.</p></div>
+        <div class="sc-mapbox"><svg id="scMap" aria-label="Supply chain map of Bangladesh"></svg><p class="tiny">Real map of Bangladesh. Dhaka steps are shown in the zoom circle. Tap a pin or a step.</p></div>
         <div class="sc-side">
           <div id="scSteps" class="sc-steps"></div>
           <div id="scDetail" class="sc-detail"></div>
@@ -48,6 +48,16 @@
       </div>
     </div>
     <div class="ops-pane" id="paneMK" hidden>
+      <div class="ro-wrap">
+        <div class="sc-mapbox"><svg id="roMap" aria-label="Where we grow, year by year"></svg></div>
+        <div class="ro-side">
+          <p class="eyebrow">Where we grow</p>
+          <h3>Dhaka first. Then the cities that already ordered.</h3>
+          <div id="roYears" class="ro-years"></div>
+          <div id="roInfo" class="ro-info"></div>
+          <p class="ro-key"><i></i> Beds on the Care Plan, by city &nbsp; <i class="g"></i> Pre-orders already in (Dec 2026)</p>
+        </div>
+      </div>
       <div id="mkTabs" class="mk-tabs"></div>
       <div id="mkBody"></div>
     </div>
@@ -70,6 +80,7 @@
 <script src="config.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="bdmap.js"></script>
 <script src="maps.js"></script>
 </body>
 </html>

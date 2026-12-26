@@ -317,3 +317,31 @@ input,select{border-radius:14px;background:#FFFCF7}
 .ev-src{font-size:.8rem;font-weight:600;color:var(--ink)!important}
 .ev-ours{background:var(--navy);border-color:var(--navy)}.ev-ours h3{color:#fff}.ev-ours p{color:#C9CDE0}.ev-ours .ev-src{color:var(--or)!important}.ev-ours .ev-tag{background:var(--or);color:#1b1200}
 @media (max-width:900px){.explore .ex-grid,.ev-grid{grid-template-columns:1fr}}
+
+/* ===== real Bangladesh map ===== */
+.sc-mapbox{padding:.6rem;overflow:hidden}.sc-mapbox svg{display:block;width:100%;height:auto;border-radius:18px}
+.bd-country{font-size:22px;font-weight:800;letter-spacing:.35em;fill:#D8CBB4}
+.bd-sea{font:italic 30px "Instrument Serif",serif;fill:#7FA3CC;letter-spacing:.04em}
+.bd-name{font-size:17px;font-weight:800;letter-spacing:.5em;fill:#B8742A;opacity:.55}
+.bd-river{font:italic 17px "Instrument Serif",serif;fill:#5E8FC4}
+.bd-city{font-size:15px;font-weight:600;fill:#2a2d45;paint-order:stroke;stroke:#FFF4E0;stroke-width:4px}.bd-city.b{font-weight:800;fill:#1E2A9E}
+.bd-compass{font-size:14px;font-weight:800;fill:#15172B}.bd-scale{font-size:13px;font-weight:700;fill:#15172B}
+.bd-inset{font-size:14px;font-weight:800;letter-spacing:.25em;fill:#1E2A9E}
+.bd-legend{font-size:13px;font-weight:600;fill:#15172B}
+.sc-route{animation:dash 6s linear infinite}@keyframes dash{to{stroke-dashoffset:-110}}
+.sc-pin{cursor:pointer}.sc-drop{fill:#1E2A9E;stroke:#fff;stroke-width:3;transition:fill .2s}
+.sc-halo{fill:#EBA33A;opacity:0;transform:translateY(-28px);transform-box:fill-box;transform-origin:center}
+.sc-pin.on .sc-drop,.sc-pin:hover .sc-drop{fill:#EBA33A}
+.sc-pin.on .sc-halo{opacity:.35;animation:halo 1.6s ease-out infinite}
+@keyframes halo{0%{transform:translateY(-28px) scale(.6);opacity:.5}100%{transform:translateY(-28px) scale(1.6);opacity:0}}
+.ro-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center;margin-bottom:2rem}
+.ro-side h3{font-size:1.6rem;margin:.2rem 0 1rem}
+.ro-years{display:flex;gap:.6rem;flex-wrap:wrap}
+.ro-years button{font:inherit;font-weight:800;font-size:1.2rem;border:2px solid var(--line);background:#fff;border-radius:16px;padding:.6rem 1.1rem;cursor:pointer;color:var(--navy);text-align:left;transition:.2s}
+.ro-years button small{display:block;font-size:.78rem;font-weight:600;color:var(--mut)}
+.ro-years button.on{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 10px 24px rgba(30,42,158,.25)}.ro-years button.on small{color:var(--or)}
+.ro-info{margin-top:1rem;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:1.1rem 1.3rem;display:grid;gap:.3rem}.ro-info b{color:var(--or2)}
+.ro-key{font-size:.82rem;color:var(--mut);margin-top:.9rem}.ro-key i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--navy);vertical-align:-1px;margin-right:.25rem}.ro-key i.g{background:#fff;border:3px solid var(--green)}
+.ro-num{font-size:16px;font-weight:800;fill:#fff}
+.ro-pulse{animation:pulse 2.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{50%{transform:scale(1.12);opacity:.08}}
+@media (max-width:900px){.ro-wrap{grid-template-columns:1fr}}

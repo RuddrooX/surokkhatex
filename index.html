@@ -8,8 +8,9 @@
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="yc.css">
 </head>
 <body>
 
@@ -27,66 +28,26 @@
   </nav>
 </header>
 
-<main id="top"><section class="hero"><div class="blob b1"></div><div class="blob b2"></div>
-    <div class="hero-text">
-      <p class="eyebrow">Bangladesh's 1st jute-made medical textile</p>
-      <h1>Hospital cloth that <em>fights germs</em>, at the price of ordinary cloth.</h1>
-      <p class="lead">A clinical-grade, germ-killing fabric: Bangladeshi jute with copper locked into the fibre. Made for hospital wards and for everyday use.</p>
-      <div class="cta">
-        <a href="order.html" class="btn">Pre-order from Tk 20</a>
-        <a href="products.html#hospitals" class="btn btn-ghost">For hospitals</a>
-      </div>
-      <div class="live" aria-live="polite">
-        <div><b id="liveOrders">0</b><span>pre-orders</span></div>
-        <div><b id="liveUnits">0</b><span>pieces</span></div>
-        <div><b id="liveTaka">Tk 0</b><span>pre-ordered</span></div>
-      </div>
-      <p class="tiny" id="liveNote">Live count of real pre-orders.</p>
+<main id="top">
+  <section class="y-hero">
+    <div class="y-hero-l">
+      <a class="y-pill" href="science.html#prototype"><span class="dot"></span>Prototype v1 built · lab tests next <i>→</i></a>
+      <h1>Hospital linen that <span class="serif">kills germs.</span></h1>
+      <p class="y-sub">SurokkhaTEX makes clinical-grade, germ-killing fabric from Bangladeshi jute with copper locked into the fibre, at the price of ordinary hospital linen.</p>
+      <div class="y-cta"><a href="order.html" class="btn">Pre-order from Tk 20</a><a href="products.html#hospitals" class="btn btn-ghost">For hospitals →</a></div>
+      <div class="y-proof"><span><b>25</b> paid pre-orders</span><span><b>26</b> on waitlist</span><span><b>4</b> doctors on video</span><span><b>1.5 yrs</b> R&amp;D</span></div>
     </div>
-    <div class="hero-art">
-      <img src="logo.png" alt="SurokkhaTEX logo: Protection at Every Touch" class="logo-card">
-      <a class="swatch" href="#story">
-        <img src="story-poster.jpg" alt="Copper on jute fibre, still from our video">
-        <span>&#9654; Watch our story</span>
-      </a>
+    <div class="y-hero-r">
+      <img class="y-img-main" src="kit.jpg" alt="SurokkhaTEX hospital kit: gown, bed-sheet and curtain">
+      <img class="y-img-small" src="jute.jpg" alt="Raw Bangladeshi jute fibre">
+      <div class="y-float"><small>Made from</small><b>100% Bangladeshi jute</b><span>+ copper, heat-fixed</span></div>
     </div>
   </section>
-<div class="band" aria-hidden="true"><div class="band-track">
-    <span>100% jute</span><span>Copper fights bacteria</span><span>Washable and reusable</span><span>Reetha + green tea + neem softened</span><span>Made in Bangladesh</span><span>Paid in taka</span>
-    <span>100% jute</span><span>Copper fights bacteria</span><span>Washable and reusable</span><span>Reetha + green tea + neem softened</span><span>Made in Bangladesh</span><span>Paid in taka</span>
-  </div></div>
 
-  
+  <section class="y-logos"><span>Lab testing planned with</span><b>Intertek</b><b>Bureau Veritas</b><i></i><span>Advisors from</span><b>Sonali Aansh</b><b>H&amp;M</b><b>Levi's</b></section>
 
-  <section id="real" class="sec real">
-    <p class="eyebrow">Before launch · real people, real money</p>
-    <h2>They paid before we even <em>launched.</em></h2>
-    <p class="lead">Every name below is a real person from our pre-order and waitlist register. Paid pre-orders were sent by bKash.</p>
-    <div class="kpis reveal real-kpis">
-      <div class="kpi hot"><b data-k="preCount">0</b><span>paid pre-orders</span></div>
-      <div class="kpi hot"><b data-k="preTaka">Tk 0</b><span>paid by bKash</span></div>
-      <div class="kpi"><b data-k="wlCount">0</b><span>on the waitlist</span></div>
-      <div class="kpi"><b data-k="wlTaka">Tk 0</b><span>waitlist pipeline</span></div>
-      <div class="kpi"><b data-k="cities">0</b><span>cities</span></div>
-    </div>
-    <div class="pwall" id="peopleWall" aria-label="Recent sign-ups"></div>
-    <div class="real-cta"><a class="btn" href="order.html">Join them: pre-order</a><a class="btn btn-ghost" href="order.html#waitlist">Join the free waitlist</a><a class="link" href="doctors.html#supporters">See the full register →</a></div>
-  </section>
-
-  <section id="doctors" class="sec dark">
-    <p class="eyebrow">Doctors who spoke to us</p>
-    <h2>Doctors told us what they <em>see on the wards.</em></h2>
-    <div class="reveal docs" id="docGrid"></div>
-    <p class="real-more"><a class="link" href="doctors.html">All doctors + supporters →</a></p>
-  </section>
-
-<section id="story" class="sec story dark">
-    <p class="eyebrow">Our story</p>
-    <h2>Why we built <em>SurokkhaTEX</em></h2>
-    <video src="surokkhatex-story.mp4" poster="story-poster.jpg" controls preload="metadata" playsinline></video>
-  </section>
-<section id="problem" class="sec">
-    <p class="eyebrow">The problem</p>
+  <section id="problem" class="sec">
+    <p class="eyebrow">01 · The problem</p>
     <div class="split"><h2>Hospital cloth touches every patient. Nothing on it stops germs.</h2><img src="germs.jpg" alt="Bacteria, illustration" class="round"></div>
     <div class="reveal stats">
       <div class="stat"><b>9.4%</b><p>of patients in a Dhaka hospital caught an infection there</p><small>Afroz et al., 2017</small></div>
@@ -96,18 +57,68 @@
     </div>
   </section>
 
-  <section class="sec explore">
-    <p class="eyebrow">Explore</p>
-    <h2>Everything about SurokkhaTEX, <em>one page at a time.</em></h2>
-    <div class="ex-grid">
-      <a class="ex-card" href="science.html"><b>How it works</b><span>The science, Prototype v1, research and lab tests</span><i>→</i></a>
-      <a class="ex-card" href="products.html"><b>Products</b><span>Gowns, sheets, curtains, masks, handkerchiefs and hospital plans</span><i>→</i></a>
-      <a class="ex-card" href="model.html"><b>Our model</b><span>Supply chain map, marketing plan, stakeholders</span><i>→</i></a>
-      <a class="ex-card" href="doctors.html"><b>Doctors + supporters</b><span>Doctor videos, pre-order and waitlist register</span><i>→</i></a>
-      <a class="ex-card ex-main" href="order.html"><b>Pre-order or join the waitlist</b><span>Pay with bKash, or join free to try it first</span><i>→</i></a>
+  <section class="sec y-sol">
+    <p class="eyebrow">02 · The solution</p>
+    <h2>Cloth that fights back, <span class="serif">not just gets washed.</span></h2>
+    <div class="y-steps">
+      <div><span>1</span><b>Bangladeshi jute</b><p>Fine Tossa jute, softened with reetha, green tea and neem.</p></div>
+      <div><span>2</span><b>Copper, locked in</b><p>Copper is bonded and heat-fixed into the fibre, so it works with any detergent.</p></div>
+      <div><span>3</span><b>Tested every batch</b><p>A swatch from each batch is kill-tested before it ships.</p></div>
     </div>
+    <div class="y-prod">
+      <a href="products.html"><img src="gown.jpg" alt=""><b>Patient gown</b><span>Tk 450</span></a>
+      <a href="products.html"><img src="sheet.jpg" alt=""><b>Bed-sheet</b><span>Tk 550</span></a>
+      <a href="products.html"><img src="curtain.jpg" alt=""><b>Privacy curtain</b><span>Tk 1,250</span></a>
+    </div>
+    <p class="y-more"><a class="link" href="science.html">How it works + the research →</a></p>
   </section>
 
+  <section id="real" class="sec real">
+    <p class="eyebrow">03 · Traction, before launch</p>
+    <h2>Real people paid <span class="serif">before we launched.</span></h2>
+    <p class="lead">Every name below comes from our pre-order and waitlist register. Pre-orders are deposits paid by bKash, fully refundable until we ship.</p>
+    <div class="kpis reveal real-kpis">
+      <div class="kpi hot"><b data-k="preCount">0</b><span>paid pre-orders</span></div>
+      <div class="kpi hot"><b data-k="preTaka">Tk 0</b><span>in deposits</span></div>
+      <div class="kpi"><b data-k="wlCount">0</b><span>on the waitlist</span></div>
+      <div class="kpi"><b data-k="wlTaka">Tk 0</b><span>waitlist pipeline</span></div>
+      <div class="kpi"><b data-k="cities">0</b><span>cities</span></div>
+    </div>
+    <div class="pwall" id="peopleWall" aria-label="Recent sign-ups"></div>
+    <div class="real-cta"><a class="btn" href="order.html">Pre-order</a><a class="btn btn-ghost" href="order.html#waitlist">Join the free waitlist</a><a class="link" href="doctors.html#supporters">See the full register →</a></div>
+  </section>
+
+  <section id="doctors" class="sec dark">
+    <p class="eyebrow">04 · Doctors</p>
+    <h2>Doctors told us what they <span class="serif">see on the wards.</span></h2>
+    <div class="reveal docs" id="docGrid"></div>
+  </section>
+
+  <section id="story" class="sec story">
+    <p class="eyebrow">05 · Why we started</p>
+    <h2>It started with <span class="serif">my mother's hospital bed.</span></h2>
+    <video src="surokkhatex-story.mp4" poster="story-poster.jpg" controls preload="metadata" playsinline></video>
+  </section>
+
+  <section id="team" class="sec y-team">
+    <p class="eyebrow">06 · Team</p>
+    <h2>Built by people who grew up <span class="serif">in textiles and trade.</span></h2>
+    <div class="tm-grid"><div class="tm"><img src="team-sayed.jpg" alt="Abdullah Abu Sayed" loading="lazy"><b>Abdullah Abu Sayed</b><span class="tm-role">CEO & CFO</span><span class="tm-bio">Grew up in a family fabric-merchant business</span></div><div class="tm"><img src="team-zawad.jpg" alt="Qazi Zawad" loading="lazy"><b>Qazi Zawad</b><span class="tm-role">CSO</span><span class="tm-bio">Family business background</span></div><div class="tm"><img src="team-asrar.jpg" alt="Asrar Mostafa" loading="lazy"><b>Asrar Mostafa</b><span class="tm-role">COO</span><span class="tm-bio">Family commodity business</span></div><div class="tm"><img src="team-nafis.jpg" alt="Nafis Ahnaf" loading="lazy"><b>Nafis Ahnaf</b><span class="tm-role">CMO</span><span class="tm-bio">Family distribution business</span></div></div>
+    <h3 class="tm-h">Advisors</h3>
+    <div class="tm-grid"><div class="tm tm-adv"><img src="team-didar.jpg" alt="Didar Alam" loading="lazy"><b>Didar Alam</b><span class="tm-bio">Director, Sonali Aansh Mills</span></div><div class="tm tm-adv"><img src="team-taskin.jpg" alt="Taskin Wadud" loading="lazy"><b>Taskin Wadud</b><span class="tm-bio">Sourcing Manager, H&M</span></div><div class="tm tm-adv"><img src="team-mollick.jpg" alt="Md. Mollick" loading="lazy"><b>Md. Mollick</b><span class="tm-bio">Sourcing Analyst, Levi's</span></div><div class="tm tm-adv"><img src="team-siam.jpg" alt="Xahidul Siam" loading="lazy"><b>Xahidul Siam</b><span class="tm-bio">Director, Growth Agro Traders Logistics</span></div></div>
+  </section>
+
+  <section id="faq" class="sec y-faq">
+    <p class="eyebrow">07 · FAQ</p>
+    <h2>Straight answers.</h2>
+    <div class="faq"><details class="faq-i"><summary>Is it proven to kill germs?</summary><p>Not on our fabric yet, and we say so. Copper-treated hospital linen is well studied (see the research). Our Prototype v1 is made; lab tests at Intertek or Bureau Veritas are planned for Months 1-5. We will only claim the kill rate and wash count that pass.</p></details><details class="faq-i"><summary>What stage is SurokkhaTEX at?</summary><p>Pre-seed and pre-revenue. We have a working prototype and early demand validation: 25 paid pre-orders (customer deposits by bKash), 26 people on the waitlist and 4 doctors backing us on video. Revenue starts when certified products ship.</p></details><details class="faq-i"><summary>How much does it cost?</summary><p>Patient gown Tk 450, bed-sheet Tk 550, privacy curtain Tk 1,250, head mask Tk 20, handkerchief Tk 30. Hospitals can add a Starter kit and a Care Plan.</p></details><details class="faq-i"><summary>What if launch is delayed or tests fail?</summary><p>Pre-orders get a full refund to the same bKash number any time before shipping, and automatically if the fabric does not pass the lab. See our terms.</p></details><details class="faq-i"><summary>Is it safe on skin?</summary><p>It must pass skin-safety tests (ISO 10993) before it touches a patient. Nothing ships before that.</p></details></div>
+  </section>
+
+  <section class="y-final">
+    <h2>Protection at every touch.</h2>
+    <p>Reserve yours today. Full refund any time before we ship.</p>
+    <div class="y-cta"><a href="order.html" class="btn">Pre-order</a><a href="order.html#waitlist" class="btn btn-ghost">Join the waitlist</a></div>
+  </section>
 </main>
 
 <footer class="foot dark">

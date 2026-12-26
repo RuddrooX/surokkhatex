@@ -55,12 +55,12 @@
 
   // ---------- 1. supply chain ----------
   const steps = [
-    { n: "Jute farms", where: "Rangpur + Faridpur", ll: [89.25, 25.75], alt: [[89.84, 23.61]], time: "Harvest season", cost: "Raw Tossa Tk 134 / kg (Tk 5,000 a maund) · fibre = Tk 213 per kg of fabric", what: "We buy raw Tossa jute straight from farming districts." },
-    { n: "Spinning + weaving", where: "BJSA member mills", ll: [90.0, 24.42], time: "2-3 weeks", cost: "Spinning Tk 52 + weaving Tk 45 per kg", what: "Fibre is spun into yarn and woven into 150-250 GSM fabric." },
-    { n: "Treatment", where: "Gazipur dyeing house", ll: [90.42, 24.0], inset: true, time: "2 days", cost: "Softening Tk 35 + copper Tk 42 + finishing Tk 35 per kg", what: "Reetha, green tea and neem soften the jute; copper is bonded and heat-fixed into the fibre." },
-    { n: "Stitching", where: "Mirpur, Dhaka", ll: [90.36, 23.81], inset: true, time: "3 days", cost: "Tk 30 per sheet · Tk 50 per gown · Tk 220 per curtain", what: "Gowns, sheets, curtains, masks and handkerchiefs are cut and stitched." },
-    { n: "QC + kill-test", where: "Dhaka hub", ll: [90.40, 23.75], inset: true, time: "Same day", cost: "Pack + QC Tk 20 per piece", what: "A swatch from every batch is kill-tested before anything ships." },
-    { n: "To hospitals + people", where: "Dhaka first, then Chattogram + Sylhet", ll: [91.83, 22.36], alt: [[91.87, 24.9], [88.6, 24.37], [89.94, 24.92]], time: "Same day in Dhaka", cost: "Kit Tk 1,800 / bed · Care Plan Tk 650 / bed / month", what: "Hospitals get kits and the Care Plan; people order through bKash pre-orders. Pre-orders already from Dhaka, Chattogram, Rajshahi, Jamalpur." }
+    { n: "Jute farms", where: "Rangpur + Faridpur", ll: [89.25, 25.75], alt: [[89.84, 23.61]], time: "Harvest season", cost: "", what: "We buy raw Tossa jute straight from farming districts." },
+    { n: "Spinning + weaving", where: "BJSA member mills", ll: [90.0, 24.42], time: "2-3 weeks", cost: "", what: "Fibre is spun into yarn and woven into 150-250 GSM fabric." },
+    { n: "Treatment", where: "Gazipur dyeing house", ll: [90.42, 24.0], inset: true, time: "2 days", cost: "", what: "Reetha, green tea and neem soften the jute; copper is bonded and heat-fixed into the fibre." },
+    { n: "Stitching", where: "Mirpur, Dhaka", ll: [90.36, 23.81], inset: true, time: "3 days", cost: "", what: "Gowns, sheets, curtains, masks and handkerchiefs are cut and stitched." },
+    { n: "QC + kill-test", where: "Dhaka hub", ll: [90.40, 23.75], inset: true, time: "Same day", cost: "", what: "A swatch from every batch is kill-tested before anything ships." },
+    { n: "To hospitals + people", where: "Dhaka first, then Chattogram + Sylhet", ll: [91.83, 22.36], alt: [[91.87, 24.9], [88.6, 24.37], [89.94, 24.92]], time: "Same day in Dhaka", cost: "", what: "Hospitals get kits and the Care Plan; people order through bKash pre-orders. Pre-orders already from Dhaka, Chattogram, Rajshahi, Jamalpur." }
   ];
   const svg = $("#scMap");
   if (svg && M) {
@@ -112,7 +112,7 @@
       const s = steps[i];
       $$(".sc-step").forEach(b => b.classList.toggle("on", +b.dataset.i === i));
       $$(".sc-pin").forEach(g => g.classList.toggle("on", +g.dataset.i === i));
-      $("#scDetail").innerHTML = `<p class="eyebrow">Step ${i + 1} · ${s.where}</p><h3>${s.n}</h3><p>${s.what}</p><p class="sc-cost">${s.cost}</p><p class="tiny">Time: ${s.time}</p>`;
+      $("#scDetail").innerHTML = `<p class="eyebrow">Step ${i + 1} · ${s.where}</p><h3>${s.n}</h3><p>${s.what}</p><p class="tiny">Time: ${s.time}</p>`;
     }
     pick(0);
   }
@@ -150,10 +150,10 @@
 
   // ---------- 2. marketing ----------
   const plans = [
-    { t: "Year 1 · Hospitals", name: "Every Bed Protected", kpi: "3 paid ward trials → 250 beds on the Care Plan", st: [["Aware", "Doctor meetings in ICU + surgery, healthcare expo stall, conference poster, LinkedIn case story"], ["Consider", "Proof pack for purchase managers: lab report + DGDA letter"], ["Convert", "Paid trial: 3 private hospitals, 20-50 beds, 3 months at Tk 500 / bed / month; vendor + e-GP listing"]] },
+    { t: "Year 1 · Hospitals", name: "Every Bed Protected", kpi: "3 paid ward trials → 250 beds on the Care Plan", st: [["Aware", "Doctor meetings in ICU + surgery, healthcare expo stall, conference poster, LinkedIn case story"], ["Consider", "Proof pack for purchase managers: lab report + DGDA letter"], ["Convert", "Paid trial: 3 private hospitals, 20-50 beds, 3 months at a trial price; vendor + e-GP listing"]] },
     { t: "Year 1 · People", name: "Carry Clean", kpi: "Already 25 paid pre-orders (Tk 8,400) + 26 on the waitlist", st: [["Aware", "Our story video + families' testimonials on Facebook, Instagram, YouTube"], ["Consider", "Campus booths: 200 samples for nursing and medical students; 4 doctor videos"], ["Convert", "bKash pre-orders on this site, combo pack, Daraz, Topkhana, hospital pharmacies"]] },
     { t: "Year 2 · Dhaka", name: "Grow in Dhaka", kpi: "1,000 beds · first e-GP tender won", st: [["Aware", "Case stories to hospital-group head offices; register with CMSD; short videos for families"], ["Consider", "Reference hospital visits; tender papers with Intertek / Bureau Veritas certificates"], ["Convert", "Hospital-group deal (3+ branches); pharmacy chain listing + Daraz"]] },
-    { t: "Year 3 · Beyond Dhaka", name: "Go national", kpi: "3,000 beds in 3 cities · break-even", st: [["Aware", "City distributors in Chattogram + Sylhet (12% margin); NGO clinic samples"], ["Consider", "Local hospital demos with our distributors"], ["Convert", "Annual NGO supply contracts; supershop launch"]] }
+    { t: "Year 3 · Beyond Dhaka", name: "Go national", kpi: "3,000 beds in 3 cities · break-even", st: [["Aware", "City distributors in Chattogram + Sylhet; NGO clinic samples"], ["Consider", "Local hospital demos with our distributors"], ["Convert", "Annual NGO supply contracts; supershop launch"]] }
   ];
   const mt = $("#mkTabs"), mb = $("#mkBody");
   if (mt) {
@@ -168,10 +168,10 @@
   // ---------- 3. stakeholders ----------
   const groups = [
     { k: "cust", n: "Customers", c: "#1E2A9E", items: [["Private hospitals", "Primary buyer: kit + Care Plan", "Fewer infections, no new process", "Paid trials, then contracts"], ["Public hospitals (CMSD / e-GP)", "Tender buyer from Year 2", "Lower-cost protected linen", "Certificates + tender papers"], ["Doctors + nurses", "Open the door to hospitals", "Safer wards, credible proof", "Testimonials, trial champions"], ["NGO + relief clinics", "Supply contracts from Year 3", "Durable, local linen", "Annual orders"], ["Families + students", "Masks, handkerchiefs, pre-orders", "Everyday protection", "Early cash + word of mouth"]] },
-    { k: "sup", n: "Suppliers", c: "#D9822B", items: [["Jute farmers", "Raw Tossa from Rangpur + Faridpur", "Steady buyer (70 t a year by 2029)", "Fibre at Tk 134 / kg"], ["BJSA member mills", "Spinning + weaving", "New medical-grade orders", "Yarn and fabric, 2-3 weeks"], ["Gazipur dyeing houses", "Softening + copper + heat-fix", "Paid treatment runs", "2-day turnaround, ETP compliance"], ["Mirpur stitching units", "Cut + stitch", "Regular piece work", "3-day turnaround"], ["Topkhana suppliers", "Trims + packaging", "Repeat orders", "Reliable trims at low cost"]] },
+    { k: "sup", n: "Suppliers", c: "#D9822B", items: [["Jute farmers", "Raw Tossa from Rangpur + Faridpur", "Steady buyer (70 t a year by 2029)", "Quality Tossa fibre"], ["BJSA member mills", "Spinning + weaving", "New medical-grade orders", "Yarn and fabric, 2-3 weeks"], ["Gazipur dyeing houses", "Softening + copper + heat-fix", "Paid treatment runs", "2-day turnaround, ETP compliance"], ["Mirpur stitching units", "Cut + stitch", "Regular piece work", "3-day turnaround"], ["Topkhana suppliers", "Trims + packaging", "Repeat orders", "Reliable trims at low cost"]] },
     { k: "val", n: "Validators + regulators", c: "#2E9E6B", items: [["Intertek / Bureau Veritas", "Lab tests (planned, Months 1-5)", "Testing contracts", "99.9% kill, wash, skin tests"], ["DGDA", "Decides if it is a medical device", "Safe, compliant products", "Classification letter"], ["BUTEX / BJRI", "Textile research partner", "Applied research", "Recipe and process support"], ["University lab", "First kill check (Month 1)", "Student research", "AATCC 147 test"]] },
-    { k: "ch", n: "Channels", c: "#8B5A12", items: [["bKash", "Payments for pre-orders", "Transactions", "Easy mobile payment"], ["Daraz", "Online store", "Sales commission", "National reach"], ["Pharmacies", "Hospital + chain pharmacies", "New product margin", "Shelf space"], ["City distributors", "Chattogram + Sylhet (Year 3)", "12% margin", "Local hospital access"]] },
-    { k: "back", n: "Backers", c: "#6B6F86", items: [["Advisors", "Sonali Ash Mills, H&M, Levi's, Growth Agro", "Impact + equity of effort", "Industry guidance, contacts"], ["Seed investors", "Tk 1 crore ask", "Profit from 2029, seed back ~2030", "Capital"], ["Hult Prize", "Competition platform", "Strong social ventures", "Visibility, mentoring"], ["Startup grants", "Non-dilutive support", "Measured impact", "Bridge funding"]] }
+    { k: "ch", n: "Channels", c: "#8B5A12", items: [["bKash", "Payments for pre-orders", "Transactions", "Easy mobile payment"], ["Daraz", "Online store", "Sales commission", "National reach"], ["Pharmacies", "Hospital + chain pharmacies", "New product margin", "Shelf space"], ["City distributors", "Chattogram + Sylhet (Year 3)", "A distribution margin", "Local hospital access"]] },
+    { k: "back", n: "Backers", c: "#6B6F86", items: [["Advisors", "Sonali Ash Mills, H&M, Levi's, Growth Agro", "Impact + equity of effort", "Industry guidance, contacts"], ["Investors", "Pre-seed round", "A share in a growing health-textile company", "Capital to certify and scale"], ["Hult Prize", "Competition platform", "Strong social ventures", "Visibility, mentoring"], ["Startup grants", "Non-dilutive support", "Measured impact", "Bridge funding"]] }
   ];
   const ss = $("#shMap");
   if (ss) {

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our model | SurokkhaTEX</title>
+<meta name="description" content="Clinical-grade, germ-killing jute fabric from Bangladesh. Pre-order for yourself or for your hospital.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="index.html" class="brand"><span class="b1">Surokkha</span><span class="b2">TEX</span></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav class="links">
+    <a href="index.html">Home</a>
+    <a href="science.html">How it works</a>
+    <a href="products.html">Products</a>
+    <a href="model.html" class="active">Our model</a>
+    <a href="doctors.html">Doctors</a>
+    <a href="order.html#waitlist">Waitlist</a>
+    <a href="order.html" class="btn btn-sm">Pre-order</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="page-head"><a href="index.html">Home</a> <span>/</span> Our model</div>
+<section id="model" class="sec ops">
+    <p class="eyebrow">Our model</p>
+    <h2>From jute farm to hospital bed, <em>and everyone in between.</em></h2>
+    <div class="ops-tabs" role="tablist">
+      <button class="on" data-pane="paneSC">Supply chain map</button>
+      <button data-pane="paneMK">Marketing initiatives</button>
+      <button data-pane="paneSH">External stakeholders</button>
+    </div>
+    <div class="ops-pane" id="paneSC">
+      <div class="sc-wrap">
+        <div class="sc-mapbox"><svg id="scMap" viewBox="0 0 600 640" aria-label="Supply chain map of Bangladesh"></svg><p class="tiny">Schematic map, not to scale. Tap a step or a pin.</p></div>
+        <div class="sc-side">
+          <div id="scSteps" class="sc-steps"></div>
+          <div id="scDetail" class="sc-detail"></div>
+          <div class="sc-total"><b>Tk 422</b> per kg of finished fabric, all Bangladeshi inputs · 1 tonne of raw jute = 691 kg fabric ≈ 960 bed-sheets</div>
+        </div>
+      </div>
+    </div>
+    <div class="ops-pane" id="paneMK" hidden>
+      <div id="mkTabs" class="mk-tabs"></div>
+      <div id="mkBody"></div>
+    </div>
+    <div class="ops-pane" id="paneSH" hidden>
+      <div id="shChips" class="sh-chips"></div>
+      <div class="sh-wrap">
+        <svg id="shMap" viewBox="0 0 900 640" aria-label="External stakeholder map"></svg>
+        <div id="shDetail" class="sh-detail"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot dark">
+  <img src="logo.png" alt="SurokkhaTEX">
+  <p>Protection at every touch. Made in Bangladesh.</p>
+  <p class="tiny">Products are in development. Antibacterial claims will be stated only after certified lab results.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="maps.js"></script>
+</body>
+</html>

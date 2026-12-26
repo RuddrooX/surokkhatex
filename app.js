@@ -1,5 +1,5 @@
 (() => {
-  const S = window.SITE, $ = (q) => document.querySelector(q), $$ = (q) => document.querySelectorAll(q);
+  const S = window.SITE, $ = (q) => document.querySelector(q) || document.createElement("input"), $$ = (q) => document.querySelectorAll(q);
   const esc = (t) => String(t ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const tk = (n) => "Tk " + Number(n).toLocaleString("en-IN");
   const store = {
@@ -29,7 +29,7 @@
   // tabs
   const showTab = (t) => { $$(".tab").forEach((b) => { const on = b.dataset.tab === t; b.classList.toggle("active", on); b.setAttribute("aria-selected", on); }); $$(".panel").forEach((p) => (p.hidden = p.dataset.panel !== t)); };
   $$(".tab").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab)));
-  document.querySelector('a[href="#hospitals"]').addEventListener("click", () => showTab("hospitals"));
+  if (location.hash === "#hospitals" && document.querySelector(".tab")) showTab("hospitals");
 
   // certificates
   $("#certGrid").innerHTML = S.certs.map((c) => `<article class="cert">
@@ -71,7 +71,7 @@
     const a = e.target.closest("[data-add]"); if (!a) return;
     const p = ALL.find((x) => x.id === a.dataset.add); qty[p.id] = (qty[p.id] || 0) + 1; store.set("stx_qty2", qty);
     setBuyer(p.seg); a.textContent = "Added ✓"; setTimeout(() => (a.textContent = "Add to pre-order"), 1200);
-    $("#preorder").scrollIntoView({ behavior: "smooth" });
+    if (document.querySelector("#preorder")) $("#preorder").scrollIntoView({ behavior: "smooth" }); else setTimeout(() => (location.href = "order.html"), 500);
   });
   $("#bkNum").textContent = S.bkashNumber; $("#bkType").textContent = S.bkashType;
   $("#copyNum").addEventListener("click", async () => { try { await navigator.clipboard.writeText(S.bkashNumber); $("#copyNum").textContent = "Copied"; } catch { $("#copyNum").textContent = S.bkashNumber; } });

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doctors + supporters | SurokkhaTEX</title>
+<meta name="description" content="Clinical-grade, germ-killing jute fabric from Bangladesh. Pre-order for yourself or for your hospital.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="index.html" class="brand"><span class="b1">Surokkha</span><span class="b2">TEX</span></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+  <nav class="links">
+    <a href="index.html">Home</a>
+    <a href="science.html">How it works</a>
+    <a href="products.html">Products</a>
+    <a href="model.html">Our model</a>
+    <a href="doctors.html" class="active">Doctors</a>
+    <a href="order.html#waitlist">Waitlist</a>
+    <a href="order.html" class="btn btn-sm">Pre-order</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="page-head"><a href="index.html">Home</a> <span>/</span> Doctors + supporters</div>
+<section id="doctors" class="sec dark">
+    <p class="eyebrow">Doctors who spoke to us</p>
+    <h2>Doctors told us what they <em>see on the wards.</em></h2>
+    <div class="reveal docs" id="docGrid"></div>
+  </section>
+<section id="supporters" class="sec reg">
+    <p class="eyebrow">Pre-orders &amp; waitlist</p>
+    <h2>People are already <em>lining up.</em></h2>
+    <div class="kpis reveal">
+      <div class="kpi hot"><b data-k="preCount">0</b><span>paid pre-orders</span></div>
+      <div class="kpi hot"><b data-k="preTaka">Tk 0</b><span>paid by bKash</span></div>
+      <div class="kpi"><b data-k="wlCount">0</b><span>on the waitlist</span></div>
+      <div class="kpi"><b data-k="wlTaka">Tk 0</b><span>waitlist value</span></div>
+      <div class="kpi"><b data-k="cities">0</b><span>cities</span></div>
+    </div>
+    <div class="charts reveal">
+      <div class="chart"><h3>Who signed up</h3><div id="chCat"></div></div>
+      <div class="chart"><h3>Where</h3><div id="chCity"></div></div>
+      <div class="chart"><h3>What they want</h3><div id="chProd"></div></div>
+    </div>
+    <p class="legend"><i class="lp"></i> Paid pre-order <i class="lw"></i> Waitlist (no payment yet)</p>
+    <div class="filters">
+      <div class="chips" id="typeChips"><button class="chip on" data-t="all">All</button><button class="chip" data-t="Pre-Order">Pre-orders</button><button class="chip" data-t="Waitlist">Waitlist</button></div>
+      <select id="fCat" aria-label="Filter by buyer type"><option value="">All buyers</option></select>
+      <select id="fCity" aria-label="Filter by city"><option value="">All cities</option></select>
+      <input id="fSearch" type="search" placeholder="Search name or area" aria-label="Search">
+    </div>
+    <p class="tiny" id="regCount"></p>
+    <div class="regList" id="regList"></div>
+    <button class="btn btn-ghost" id="moreBtn">Show more</button>
+  </section>
+</main>
+
+<footer class="foot dark">
+  <img src="logo.png" alt="SurokkhaTEX">
+  <p>Protection at every touch. Made in Bangladesh.</p>
+  <p class="tiny">Products are in development. Antibacterial claims will be stated only after certified lab results.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="maps.js"></script>
+</body>
+</html>

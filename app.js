@@ -44,7 +44,7 @@
     return `<div class="vid" style="padding:0"><video src="${v}" ${P ? `poster="${P}"` : ""} controls preload="metadata" playsinline></video></div>`;
   };
   let P = "";
-  $("#docGrid").innerHTML = S.doctors.map((d) => (P = d.poster || "", `<article class="doc">${vid(d.video)}<div class="who"><b>${d.name}</b><span>${d.place}</span></div></article>`)).join("");
+  if (document.querySelector("#docGrid")) $("#docGrid").innerHTML = S.doctors.map((d) => (P = d.poster || "", `<article class="doc">${vid(d.video)}<div class="who"><b>${d.name}</b><span>${d.place}</span></div></article>`)).join("");
 
   // order form
   const qty = store.get("stx_qty2", {});
@@ -89,6 +89,7 @@
     if (!units()) return say("Add at least one item.", false);
     if (buyer === "B2B" && !(fd.org || "").trim()) return say("Please enter the hospital or clinic name.", false);
     if (!fd.name.trim() || !fd.address.trim()) return say("Please fill in your name and delivery address.", false);
+    if (!fd.agree) return say("Please tick that you agree to the pre-order terms.", false);
     if (!/^01[3-9]\d{8}$/.test(fd.phone.trim())) return say("Enter an 11-digit Bangladeshi mobile number.", false);
     if (fd.pay === "bkash" && !/^[A-Za-z0-9]{8,12}$/.test((fd.trx || "").trim())) return say("Enter the bKash TrxID from your payment SMS.", false);
     const id = "STX-" + Date.now().toString(36).toUpperCase().slice(-6);
@@ -117,6 +118,7 @@
       if (!fd.name.trim()) return wsay("Please enter your name.", false);
       if (!/^01[3-9]\d{8}$/.test(fd.phone.trim())) return wsay("Enter an 11-digit Bangladeshi mobile number.", false);
       if (!picked.size) return wsay("Pick at least one product you would like to try.", false);
+      if (!fd.agree) return wsay("Please tick that you agree to the waitlist terms.", false);
       const payload = { kind: "waitlist", id: "WL-" + Date.now().toString(36).toUpperCase().slice(-6), ...fd, feedback: fd.feedback ? "yes" : "no", wants: [...picked].join(", "), at: new Date().toISOString() };
       $("#wlBtn").disabled = true;
       try {
@@ -180,6 +182,15 @@
   ["#fCat", "#fCity"].forEach((s) => $(s).addEventListener("change", () => { shown = 12; renderReg(); }));
   $("#fSearch").addEventListener("input", () => { shown = 12; renderReg(); });
   $("#moreBtn").addEventListener("click", () => { shown += 12; renderReg(); });
+  // home: wall of real sign-ups (first name + last initial)
+  const wall = document.querySelector("#peopleWall");
+  if (wall) {
+    const ago = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+    const chip = (r) => `<div class="pw ${r.type === "Pre-Order" ? "pw-paid" : ""}"><i style="background:${colorOf(r.name)}">${nm(r.name).replace("Dr. ", "")[0]}</i><span><b>${esc(nm(r.name))}</b> <em>${esc(r.cat)} · ${esc(r.area || r.city)}</em><small>${r.type === "Pre-Order" ? "Paid " + tk(r.paid) + " · " : "Waitlist · "}${esc(r.product)} · ${ago(r.date)}</small></span></div>`;
+    const list = R.slice().sort((a, b) => (b.date > a.date ? 1 : -1)), half = Math.ceil(list.length / 2);
+    const row = (l, rev) => `<div class="pw-row${rev ? " rev" : ""}"><div class="pw-track">${l.map(chip).join("")}${l.map(chip).join("")}</div></div>`;
+    wall.innerHTML = row(list.slice(0, half)) + row(list.slice(half), true);
+  }
   chart("#chCat", "cat"); chart("#chCity", "city"); chart("#chProd", "product"); renderReg();
 
   // reveal on scroll + grow bars + count KPIs once visible

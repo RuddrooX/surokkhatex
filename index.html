@@ -20,6 +20,8 @@
     <a href="#problem">Problem</a>
     <a href="#how">How it works</a>
     <a href="#products">Products</a>
+    <a href="#prototype">Prototype</a>
+    <a href="#model">Our model</a>
     <a href="#doctors">Doctors</a>
     <a href="#supporters">Supporters</a>
     <a href="#certificates">Certificates</a>
@@ -125,6 +127,58 @@
   </section>
 
   <!-- DOCTORS -->
+
+  <!-- PROTOTYPE V1 -->
+  <section id="prototype" class="sec proto">
+    <div class="proto-text">
+      <p class="eyebrow">Prototype v1</p>
+      <h2>Not a slide. <em>A working fabric.</em></h2>
+      <p class="lead">Our first SurokkhaTEX prototype, made by hand. Real jute, a natural softening bath and heat, the same steps we will scale in a Gazipur dyeing house.</p>
+      <ol class="proto-steps">
+        <li><b>Jute in the bath</b><span>The fabric soaks in green tea, neem and reetha to soften it.</span></li>
+        <li><b>Heat</b><span>The bath is heated so the treatment soaks into the fibre.</span></li>
+        <li><b>Next: lab tests</b><span>Kill tests with Intertek or Bureau Veritas, planned for Months 1-5.</span></li>
+      </ol>
+      <div class="proto-badge"><i></i> Prototype v1 is made · 1.5 years of R&amp;D</div>
+    </div>
+    <div class="proto-vids">
+      <figure><video src="proto-bath.mp4" poster="poster-proto-bath.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>1 · Jute in the green tea + neem bath</figcaption></figure>
+      <figure><video src="proto-heat.mp4" poster="poster-proto-heat.jpg" autoplay muted loop playsinline preload="metadata"></video><figcaption>2 · Heating the bath</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- OUR MODEL: supply chain, marketing, stakeholders -->
+  <section id="model" class="sec ops">
+    <p class="eyebrow">Our model</p>
+    <h2>From jute farm to hospital bed, <em>and everyone in between.</em></h2>
+    <div class="ops-tabs" role="tablist">
+      <button class="on" data-pane="paneSC">Supply chain map</button>
+      <button data-pane="paneMK">Marketing initiatives</button>
+      <button data-pane="paneSH">External stakeholders</button>
+    </div>
+    <div class="ops-pane" id="paneSC">
+      <div class="sc-wrap">
+        <div class="sc-mapbox"><svg id="scMap" viewBox="0 0 600 640" aria-label="Supply chain map of Bangladesh"></svg><p class="tiny">Schematic map, not to scale. Tap a step or a pin.</p></div>
+        <div class="sc-side">
+          <div id="scSteps" class="sc-steps"></div>
+          <div id="scDetail" class="sc-detail"></div>
+          <div class="sc-total"><b>Tk 422</b> per kg of finished fabric, all Bangladeshi inputs · 1 tonne of raw jute = 691 kg fabric ≈ 960 bed-sheets</div>
+        </div>
+      </div>
+    </div>
+    <div class="ops-pane" id="paneMK" hidden>
+      <div id="mkTabs" class="mk-tabs"></div>
+      <div id="mkBody"></div>
+    </div>
+    <div class="ops-pane" id="paneSH" hidden>
+      <div id="shChips" class="sh-chips"></div>
+      <div class="sh-wrap">
+        <svg id="shMap" viewBox="0 0 900 640" aria-label="External stakeholder map"></svg>
+        <div id="shDetail" class="sh-detail"></div>
+      </div>
+    </div>
+  </section>
+
   <section id="doctors" class="sec dark">
     <p class="eyebrow">Doctors who spoke to us</p>
     <h2>Doctors told us what they <em>see on the wards.</em></h2>
@@ -262,5 +316,6 @@
 <script src="config.js"></script>
 <script src="data.js"></script>
 <script src="app.js"></script>
+<script src="maps.js"></script>
 </body>
 </html>

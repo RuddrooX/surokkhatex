@@ -44,7 +44,17 @@
     return `<div class="vid" style="padding:0"><video src="${v}" ${P ? `poster="${P}"` : ""} controls preload="metadata" playsinline></video></div>`;
   };
   let P = "";
-  if (document.querySelector("#docGrid")) $("#docGrid").innerHTML = S.doctors.map((d) => (P = d.poster || "", `<article class="doc">${vid(d.video)}<div class="who"><b>${d.name}</b><span>${d.place}</span></div></article>`)).join("");
+  const badge = (d, big) => `<span class="hb${big ? " hb-big" : ""}" style="--hc:${d.color || "#1E2A9E"}">${d.logo ? `<img src="${d.logo}" alt="${esc(d.place)} logo">` : `<i>${esc(d.short || "")}</i>`}</span>`;
+  if (document.querySelector("#docGrid")) {
+    $("#docGrid").innerHTML = S.doctors.map((d) => (P = d.poster || "", `<article class="doc">${vid(d.video)}<div class="who"><b>${d.name}</b><div class="hosp">${badge(d)}<span><strong>${esc(d.place)}</strong><small>${esc(d.city || "")}</small></span></div></div></article>`)).join("");
+    const sec = document.querySelector("#docGrid").closest("section");
+    if (sec && !sec.querySelector(".hosp-row")) sec.insertAdjacentHTML("beforeend", `<div class="hosp-row"><p>Doctors on video from</p><div>${S.doctors.map((d) => `<div class="hr-i">${badge(d, true)}<span>${esc(d.place)}</span></div>`).join("")}</div></div>`);
+  }
+  // only one video with sound plays at a time
+  document.addEventListener("play", (e) => {
+    const v = e.target; if (!(v instanceof HTMLVideoElement) || !v.controls) return;
+    document.querySelectorAll("video[controls]").forEach((o) => { if (o !== v && !o.paused) o.pause(); });
+  }, true);
 
   // order form
   const qty = store.get("stx_qty2", {});

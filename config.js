@@ -37,10 +37,11 @@ window.SITE = {
 
   // Doctors who recorded video testimonials. Put each video in /videos and write its file name,
   // or paste a YouTube link.
+  // Hospital badge: put an official logo file name in "logo" (e.g. "logo-mugda.png") once the hospital allows it; otherwise a monogram badge is shown.
   doctors: [
-    { name: "Dr. Rafi Bin Wares", place: "Mugda Medical College & Hospital", video: "rafi.mp4", poster: "poster-rafi.jpg" },
-    { name: "Dr. Soham Bijoy", place: "Rajshahi Medical College & Hospital", video: "soham.mp4", poster: "poster-soham.jpg" },
-    { name: "Dr. Abu Huraira Bin Hossain", place: "Popular Hospital, Dhanmondi", video: "huraira.mp4", poster: "poster-huraira.jpg" },
-    { name: "Dr. Ramim Islam Akib", place: "Greenlife Medical College & Hospital", video: "ramim.mp4", poster: "poster-ramim.jpg" }
+    { name: "Dr. Rafi Bin Wares", place: "Mugda Medical College & Hospital", short: "MMCH", city: "Dhaka · Government", color: "#1E7A4C", logo: "", video: "rafi.mp4", poster: "poster-rafi.jpg" },
+    { name: "Dr. Soham Bijoy", place: "Rajshahi Medical College & Hospital", short: "RMCH", city: "Rajshahi · Government", color: "#8B1E2D", logo: "", video: "soham.mp4", poster: "poster-soham.jpg" },
+    { name: "Dr. Abu Huraira Bin Hossain", place: "Popular Hospital, Dhanmondi", short: "PH", city: "Dhaka · Private", color: "#1E2A9E", logo: "", video: "huraira.mp4", poster: "poster-huraira.jpg" },
+    { name: "Dr. Ramim Islam Akib", place: "Greenlife Medical College & Hospital", short: "GMCH", city: "Dhaka · Private", color: "#2E9E6B", logo: "", video: "ramim.mp4", poster: "poster-ramim.jpg" }
   ]
 };

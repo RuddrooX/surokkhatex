@@ -85,3 +85,32 @@ h2 em,h1 em,.serif{font-family:"Instrument Serif",serif;font-style:italic;font-w
 .ops-tabs button,.mk-tabs button,.ro-years button{border:1px solid var(--line)!important;border-radius:10px!important;font-weight:600}
 .ops-tabs button.on,.ro-years button.on{background:var(--ink)!important;border-color:var(--ink)!important;box-shadow:none!important}
 .ops{background:var(--bg)}
+
+/* hospital badge on doctor cards */
+.doc .who{display:grid;gap:.6rem}
+.hosp{display:flex;gap:.6rem;align-items:center;padding:.55rem .6rem;border-radius:12px;background:#fff;border:1px solid var(--line)}
+.dark .hosp{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14)}
+.hosp-m{flex:none;display:inline-flex;align-items:center;gap:.25rem;font-style:normal;font-weight:800;font-size:.72rem;letter-spacing:.03em;color:#fff;background:#C0392B;border-radius:8px;padding:.45em .55em}
+.hosp strong{display:block;font-size:.8rem;line-height:1.25;color:var(--ink)}.dark .hosp strong{color:#fff}
+.hosp em{display:block;font-style:normal;font-size:.72rem;color:var(--mut)}.dark .hosp em{color:#AEB4DD}
+.doc-note{font-size:.8rem;color:var(--mut);margin-top:1.2rem}.dark .doc-note{color:#8E92A6}
+
+/* hospital badges */
+.hosp{display:flex;align-items:center;gap:.6rem;margin-top:.6rem;padding-top:.6rem;border-top:1px solid rgba(255,255,255,.12)}
+.hosp strong{display:block;font-size:.8rem;font-weight:600;line-height:1.25;color:inherit}.hosp small{font-size:.72rem;opacity:.65}
+.hb{flex:none;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 2px var(--hc),0 0 0 4px rgba(255,255,255,.9);overflow:hidden}
+.hb i{font-style:normal;font-weight:800;font-size:.62rem;letter-spacing:.02em;color:var(--hc)}
+.hb img{width:100%;height:100%;object-fit:contain;padding:3px}
+.hb-big{width:56px;height:56px}.hb-big i{font-size:.82rem}
+.hosp-row{margin-top:2.6rem;padding-top:1.8rem;border-top:1px solid rgba(255,255,255,.12);text-align:center}
+.hosp-row>p:first-child{font:600 .72rem ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#9DA0AE;margin:0 0 1.2rem}
+.hosp-row>div{display:flex;flex-wrap:wrap;justify-content:center;gap:1.2rem 2.4rem}
+.hr-i{display:flex;align-items:center;gap:.7rem;font-weight:600;font-size:.92rem;max-width:230px;text-align:left}
+.hosp-row .tiny{color:#8E91A0;margin-top:1.2rem}
+.doc .who{padding-bottom:.9rem}
+
+@media (max-width:760px){
+  .docs{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:.9rem;margin-left:-6vw;margin-right:-6vw;padding:0 6vw 1rem;scrollbar-width:none}
+  .docs::-webkit-scrollbar{display:none}
+  .docs .doc{flex:0 0 78%;scroll-snap-align:center}
+}
